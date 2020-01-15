@@ -10,3 +10,6 @@
 **CSS** `https://js.arcgis.com/4.9/esri/css/main.css`
 
 **JS** `https://js.arcgis.com/4.9/`
+
+
+5. Jak działa - wyrzucamy alert i wypychamy zmiany na gita
