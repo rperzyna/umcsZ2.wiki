@@ -5,7 +5,7 @@
 2. Następnie w naszym pliku html dodajemy obsługę kodu w script.js
 3. Sprawdzamy poprzez wywołanie po uruchomieniu naszej strony wyskakujacego okienka - 
 `alert("hello");`
-4. Do naszego kodu, zaraz pod dołączeniem pliku css dodajemy jeszcze dwa pliki - css i js
+4. Do naszego kodu dodajemy jeszcze dwa pliki - css i js
 
 **CSS** `https://js.arcgis.com/4.9/esri/css/main.css`
 
