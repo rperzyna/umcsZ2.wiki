@@ -11,5 +11,7 @@
 
 **JS** `https://js.arcgis.com/4.9/`
 
+// Pamiętajcie o kolejności wykonywania skryptów - najpierw niech będzie kod od esri a dopiero potem nasz//
+// defer - nie dajemy do JS od Esri
 
 5. Jak działa - wyrzucamy alert i wypychamy zmiany na gita
